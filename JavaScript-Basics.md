@@ -12,6 +12,11 @@ let obj = {name:"Vj",company:"volvo"};
         let obj1 = [{name:"Vj",company:"volvo"},
                     {name:"Praneeth",company:"Techm"}]
 
+6. New way to declare functions in latest javascript : 
+   var func1 = function() {
+    console.log("Welcome");
+   }
+
  
 
 
