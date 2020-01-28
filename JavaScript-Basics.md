@@ -35,5 +35,13 @@ https://www.geeksforgeeks.org/difference-between-var-and-let-in-javascript/
 https://www.geeksforgeeks.org/difference-between-and-operator-in-javascript/
 https://www.geeksforgeeks.org/difference-between-and-operator-in-javascript-2/
  
+11. this
 
+12. call / apply / Bind
+
+13. Json parse / Stringfy : Parse - Json to Object -- Stringfy -- Object to Json 
+
+https://javascript.info/json 
+
+14. CallBack/ Promises / Observables
 
