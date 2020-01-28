@@ -23,7 +23,7 @@ let obj = {name:"Vj",company:"volvo"};
 
 https://javascript.info/function-expressions
 
-8. Primitives in JS : number, string, boolean Object :  null , undefined 
+8. Primitives in JS : number, string, boolean Object :  null Type : undefined 
 
 9. Variable Declartion : let and var - Difference 
 
