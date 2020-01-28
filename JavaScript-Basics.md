@@ -22,6 +22,16 @@ let obj = {name:"Vj",company:"volvo"};
    Function Expression : let a = function(){....}
 
 https://javascript.info/function-expressions
+
+8. Primitives in JS : number, string, boolean Object :  null , undefined 
+
+9. Variable Declartion : let and var - Difference 
+
+var is function scope and let is block scope
+
+https://www.geeksforgeeks.org/difference-between-var-and-let-in-javascript/
+
+10. 
  
 
 
