@@ -31,7 +31,9 @@ var is function scope and let is block scope
 
 https://www.geeksforgeeks.org/difference-between-var-and-let-in-javascript/
 
-10. 
+10. Difference between == and === / !== and !=== ? 
+https://www.geeksforgeeks.org/difference-between-and-operator-in-javascript/
+https://www.geeksforgeeks.org/difference-between-and-operator-in-javascript-2/
  
 
 
