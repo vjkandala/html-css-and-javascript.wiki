@@ -17,6 +17,11 @@ let obj = {name:"Vj",company:"volvo"};
     console.log("Welcome");
    }
 
+7. Difference between Function declaration and Function Expression
+   Function Declaration : function test(){ .... }
+   Function Expression : let a = function(){....}
+
+https://javascript.info/function-expressions
  
 
 
