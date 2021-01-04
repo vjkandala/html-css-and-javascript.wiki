@@ -7,3 +7,11 @@ JavaScript Basics
   1. callback
   2. promise
   3. observables
+* There are seven types of datatypes 
+  1. number
+  2. string
+  3. boolean
+  4. null
+  5. undefined
+  6. object 
+  7. symbol
