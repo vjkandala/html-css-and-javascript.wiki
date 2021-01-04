@@ -6,7 +6,7 @@ JavaScript Basics
   to handle this we have 
   1. callback
   2. promise
-  3. observables
+  3. observables(combination of callback and promise)
 * There are seven types of datatypes 
   1. number
   2. string
