@@ -64,6 +64,9 @@ JavaScript Basics
    * * * * Mixing input and output
 * Promise
   * * You are promising that you will send value after certain period of time to js engine
-  * *  Syntax - new promise((resolve,reject) => {//Async call}); 
+  * *  Syntax - 
+       > var promObj = new promise((resolve,reject) => {//Async call}); 
+
+       > promObj.then(() => {console.log('Success'),() => {console.log('Failure')}});
 
 
