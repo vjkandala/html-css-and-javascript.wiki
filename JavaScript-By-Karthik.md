@@ -19,3 +19,9 @@ JavaScript Basics
 * Execution context - Two Types : 
   1. Global Execution context 
   2. Execution context created when function is called
+* Two phases in the Execution context 
+  1. Creation Phase - memory gets allocated 
+     > console.log(a) // displays as undefined - this is called hoisting
+     > var a = 10;
+     > console.log(a) // 10
+  2. Execution Phase - Js engine executes line by line 
