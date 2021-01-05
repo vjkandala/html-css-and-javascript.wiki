@@ -25,4 +25,6 @@ RxJs : Reactive extension for javascript(https://www.youtube.com/watch?v=1x76Thm
 * unsubscribe
 * stream of data - from - of 
 * Operators - pipe - map
+  * *  var sub = new obser.map((x)=>x.toString().toUpperCase()).subscribe({next(x) => console.log(x),
+ 
 * Subject
