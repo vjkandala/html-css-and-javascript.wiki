@@ -48,4 +48,14 @@ https://www.youtube.com/watch?v=CBTOndr6D30&list=PL5gNKLQOAmiH7d5jUr1_lpBL6e3wjP
              btnClick(){this.sub.subscribe((x) => console.log(x));}
 
              this.sub.next(); // only then it emits the data but in subscribe emits data at time of subscription
-     * * Behaviour Subject - Same like observable 
+     * * Behaviour Subject - Same like observable - Subject - cant set Initial value but Behaviour we can set Initial value
+
+              var sub = new BehaviourSubject(1) - //1 is initial value, whoever subscirbe will recieve
+
+     * * Reply Subject - Holds the buffer size which holds the previous subscribers stream of data from previous 
+
+              var sub = new ReplaySubject(3)
+
+     * * Async Subject - Results will be displayed after complete 
+
+              var sub = new AsynchSubject(3)  
