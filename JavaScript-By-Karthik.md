@@ -78,6 +78,7 @@ JavaScript Basics
       * * * East to segregate success and failures 
   * * Disadvantages
       * * * cannot be reused - Once used it is dead
+      * * * cant unsubscribe the promise
 
 
 
