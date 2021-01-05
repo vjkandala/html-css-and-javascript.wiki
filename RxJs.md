@@ -5,7 +5,9 @@ RxJs : Reactive extension for javascript
        
                   x.next("Scene 1");
                 
-                  x.next("Scenen 2"); ) }
+                  x.next("Scenen 2");
+
+                  x.complete("movei completed") ) }
 
    * * Wrap inside Button click method as below 
  
