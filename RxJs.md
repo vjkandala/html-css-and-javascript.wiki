@@ -11,11 +11,15 @@ RxJs : Reactive extension for javascript
 
    * * Wrap inside Button click method as below 
  
-           click() { new obser.subscribe({next(x) => console.log(x),
+           click() { 
+
+                    var sub = new obser.subscribe({next(x) => console.log(x),
 
                      error() => console.log('error'),
 
                      complete()=>console.log('completed')})
+
+                     sub.unsubscribe();
 
 * Subscribe
 * unsubscribe
