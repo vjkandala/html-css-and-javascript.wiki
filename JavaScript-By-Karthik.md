@@ -8,10 +8,10 @@ JavaScript Basics
   2. promise
   3. observables(combination of callback and promise)
 * There are seven types of datatypes 
-  1. number
-  2. string
-  3. boolean
-  4. null
-  5. undefined
-  6. object 
-  7. symbol
+  1. number - primitive datatypes
+  2. string - primitive datatypes
+  3. boolean- primitive datatypes
+  4. null - set by the user, it is object type 
+  5. undefined - if we dont set the value,javascript engine will assign as undefined.   
+  6. object - key-value pair var a = {name:"vijay",test:"abc"}
+  7. symbol - 
