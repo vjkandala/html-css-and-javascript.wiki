@@ -42,5 +42,5 @@ JavaScript Basics
 * Callbacks 
   * * Functions are first value objects
   * * * Function can be stored as variables
-  * * * function can be send as parameter to a function
+  * * * function can be send as parameter to a function - this is callback
   * * * function can be returned from a function
