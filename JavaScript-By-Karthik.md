@@ -30,11 +30,11 @@ JavaScript Basics
      * * Local
      * *  No block scope for var ex : 
           > > > var b = 10;
-> > >           var func1 = function(){
-> > >           for(var i =0;i<10;i++){
-> > > 	    var b = 20;
-> > > 	    console.log(b);
-> > >           }
-> > >           console.log(b);
-> > >           }
-> > >          func1();
+          > > > var func1 = function(){
+          > > > for(var i =0;i<10;i++){
+          > > > var b = 20;
+          > > > console.log(b);
+          > > > }
+          > > > console.log(b);
+          > > > }
+          > > > func1();
