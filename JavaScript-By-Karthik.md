@@ -25,3 +25,16 @@ JavaScript Basics
      * * var a = 10;
      * * console.log(a) // 10
   2. Execution Phase - Js engine executes line by line 
+* Scopes : 
+     * * Global 
+     * * Local
+     * *  No block scope for var ex : 
+          var b = 10;
+          var func1 = function(){
+          for(var i =0;i<10;i++){
+	    var b = 20;
+	    console.log(b);
+          }
+          console.log(b);
+          }
+         func1();
