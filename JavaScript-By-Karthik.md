@@ -58,4 +58,9 @@ JavaScript Basics
         > func(func1); -- func1() is function which is called, this is called as callback
 
         > var func1(){console.log(''hello);}
+   * * * callback hell(Drawbacks)
+   * * * * Maintainability
+   * * * * Erros are hard to handle
+   * * * * Mixing input and output
+
 
