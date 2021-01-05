@@ -79,6 +79,8 @@ JavaScript Basics
   * * Disadvantages
       * * * cannot be reused - Once used it is dead
       * * * cant unsubscribe the promise
+* Closure 
+  * * Access to the context in which it created even though it is returned
 
 
 
