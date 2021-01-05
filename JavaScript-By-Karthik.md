@@ -72,5 +72,10 @@ JavaScript Basics
       * * * Pending
       * * * Fullfied
       * * * Rejected
+  * * Advantages 
+      * * * Maintainable
+      * * * Easy to handle errors 
+      * * * East to segregate success and failures 
+
 
 
