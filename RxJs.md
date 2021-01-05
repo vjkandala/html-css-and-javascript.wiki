@@ -48,5 +48,4 @@ https://www.youtube.com/watch?v=CBTOndr6D30&list=PL5gNKLQOAmiH7d5jUr1_lpBL6e3wjP
              btnClick(){this.sub.subscribe((x) => console.log(x));}
 
              this.sub.next(); // only then it emits the data but in subscribe emits data at time of subscription
-          
-           * * Behaviour Subject - Same like observable 
+     * * Behaviour Subject - Same like observable 
