@@ -103,6 +103,7 @@ JavaScript Basics
 
        console.log("ret",ret.b);
 * Async - whatever you put inside this async block converted to promise 
+        
         let func2 = async() => { return 1; }
 
         func2().then((data) => {console.log(data)});
