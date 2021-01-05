@@ -33,5 +33,11 @@ RxJs : Reactive extension for javascript(https://www.youtube.com/watch?v=1x76Thm
  
 * Operators - pipe - map
   * *  var sub = new obser.map((x)=>x.toString().toUpperCase()).subscribe({next(x) => console.log(x),
+
+* Interval - used to call a service for every x period
+
+              var myInterval = interval(2000); //2 sec
+
+              btnClick(){ this.myInterval.subscribe(()=> console.log(Displaying))} // Display every 2 second
  
 * Subject
