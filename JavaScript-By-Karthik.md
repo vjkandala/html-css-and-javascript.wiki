@@ -68,5 +68,9 @@ JavaScript Basics
        > var promObj = new promise((resolve,reject) => {//Async call}); 
 
        > promObj.then(() => {console.log('Success'),() => {console.log('Failure')}});
+  * * Promosing States 
+      * * * Pending
+      * * * Fullfied
+      * * * Rejected
 
 
