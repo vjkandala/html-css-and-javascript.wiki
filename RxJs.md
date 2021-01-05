@@ -1,4 +1,4 @@
-RxJs : Reactive extension for javascript
+RxJs : Reactive extension for javascript(https://www.youtube.com/watch?v=1x76Thm5ApU&ab_channel=TechBoxToUnbox)
 
 * Observables
   * * var obser = new Observables((x) = > {
@@ -23,6 +23,6 @@ RxJs : Reactive extension for javascript
 
 * Subscribe
 * unsubscribe
-* stream of data
-* Operators
+* stream of data - from - of 
+* Operators - pipe - map
 * Subject
