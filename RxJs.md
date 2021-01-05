@@ -23,7 +23,14 @@ RxJs : Reactive extension for javascript(https://www.youtube.com/watch?v=1x76Thm
 
 * Subscribe
 * unsubscribe
-* stream of data - from - of 
+* stream of data - (from and of) other way to create observables
+                    
+                    Heroes = ["A","B","C","D"];
+
+                    from(this.heroes).subscribe((p)=>console.log(p)); // Display each element
+
+                    of(this.heroes).subscribe((p)=> console.log(p)); // Display in array
+ 
 * Operators - pipe - map
   * *  var sub = new obser.map((x)=>x.toString().toUpperCase()).subscribe({next(x) => console.log(x),
  
