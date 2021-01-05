@@ -14,5 +14,5 @@ JavaScript Basics
   4. null - set by the user, it is object type 
   5. undefined - if we dont set the value,javascript engine will assign as undefined.   
   6. object - key-value pair var a = {name:"vijay",test:"abc"}
-  7. symbol - 
+  7. symbol - will be discussed later
   All others are objects other than primitives and undefined
