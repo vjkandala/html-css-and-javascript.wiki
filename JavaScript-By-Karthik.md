@@ -76,6 +76,8 @@ JavaScript Basics
       * * * Maintainable
       * * * Easy to handle errors 
       * * * East to segregate success and failures 
+  * * Disadvantages
+      * * * cannot be reused - Once used it is dead
 
 
 
