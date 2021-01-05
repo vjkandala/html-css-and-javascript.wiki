@@ -15,3 +15,4 @@ JavaScript Basics
   5. undefined - if we dont set the value,javascript engine will assign as undefined.   
   6. object - key-value pair var a = {name:"vijay",test:"abc"}
   7. symbol - 
+  All others are objects other than primitives and undefined
