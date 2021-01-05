@@ -45,6 +45,8 @@ JavaScript Basics
   * * * function can be send as parameter to a function - this is callback
   * * * function can be returned from a function
         > var func = function(func_var){ func_var();} ;
+
         > func(func1); -- func1() is function which is called, this is called as callback
+
         > var func1(){console.log(''hello);}
 
