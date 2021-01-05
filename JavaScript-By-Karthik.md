@@ -15,4 +15,7 @@ JavaScript Basics
   5. undefined - if we dont set the value,javascript engine will assign as undefined.   
   6. object - key-value pair var a = {name:"vijay",test:"abc"}
   7. symbol - will be discussed later
-  All others are objects other than primitives and undefined
+* All others are objects other than primitives and undefined
+* Execution context - Two Types : 
+  1. Global Execution context 
+  2. Execution context created when function is called
