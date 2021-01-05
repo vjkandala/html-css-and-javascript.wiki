@@ -39,3 +39,8 @@ JavaScript Basics
           > > > }
           > > > func1();
      * * Above programs displays as 20,20 since var has no block scope, replace with let which has block scope 
+* Callbacks 
+  * * Functions are first value objects
+  * * * Function can be stored as variables
+  * * * function can be send as parameter to a function
+  * * * function can be returned from a function
