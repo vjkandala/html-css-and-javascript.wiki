@@ -33,8 +33,9 @@ JavaScript Basics
           > > > var func1 = function(){
           > > > for(var i =0;i<10;i++){
           > > > var b = 20;
-          > > > console.log(b);
+          > > > console.log(b); // 20
           > > > }
-          > > > console.log(b);
+          > > > console.log(b); // 20
           > > > }
           > > > func1();
+     * * Above programs displays as 20,20 since var has no block scope, replace with let which has block scope 
